@@ -1,0 +1,35 @@
+name: download_youtube
+description: A YouTube video downloader Flutter app.
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  youtube_explode_dart: ^2.0.0
+  path_provider: ^2.1.2
+  permission_handler: ^11.0.1
+  # Device info for Android version checking
+  device_info_plus: ^10.1.0
+
+  # HTTP requests (if needed for additional API calls)
+  http: ^1.1.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # Optional: Add app icons
+  # assets:
+  #   - assets/images/
+  #   - assets/icons/
